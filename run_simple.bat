@@ -1,0 +1,3 @@
+@echo off
+echo Starting Simple RAG Chatbot...
+uvicorn simple_app:app --reload --port 8000
